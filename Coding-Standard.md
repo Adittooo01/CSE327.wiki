@@ -25,8 +25,23 @@ function printTable($sql, $con){
 ```
 ## 2.4 Class names
 1. Class names should be written in PascalCase.
-1. Use descriptive names that indicate the purpose of the class.
+2. Use descriptive names that indicate the purpose of the class.
 ```
 connect.php
 ```
-
+## 2.4 Class names
+1. Class names should be written in PascalCase.
+2. Use descriptive names that indicate the purpose of the class.
+```
+```
+if ($row = $result->fetch_assoc()) {
+            echo "<tr>";
+            foreach($row as $col => $val)
+            {
+                echo "<th> $col </th>";
+                //echo "Column name: $col, Column Value: $val<br>";
+            }
+            echo "</tr></thead>";
+        }
+```
+```
