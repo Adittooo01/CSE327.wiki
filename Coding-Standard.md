@@ -69,3 +69,8 @@ if (isset($_POST['delete'])) {
     }
 }
 ```
+# 7. Error
+1. Error message should be clear with proper spacing.
+```
+ echo 'Query error: ' . mysqli_error($conn);
+```
