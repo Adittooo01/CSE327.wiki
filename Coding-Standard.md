@@ -1,7 +1,7 @@
 [Coding standard.pdf](https://github.com/user-attachments/files/17485660/Coding.standard.pdf)
-# Introduction
+# 1. Introduction
 In software development, coding standards refer to a set of guidelines and best practices that define how code should be written, formatted, and organized. These standards ensure consistency, maintainability, and readability across the codebase, particularly when multiple developers collaborate on a project.
-# Naming Conventions
+# 2. Naming Conventions
 ## Variable name
 1. Variables should be named using snakeCase.
 2. Descriptive and meaningful names should be used.
