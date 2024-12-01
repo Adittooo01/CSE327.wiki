@@ -15,4 +15,18 @@ $department_id = mysqli_real_escape_string($conn, $_POST['Department_ID']);
 ```
 $maxbed=300;
 ```
+## 2.3 Function names
+* Function names should follow camelCase convention.
+* Use descriptive names to indicate the purpose of the function.
+```
+function printTable($sql, $con){
+    if($sql){
+        $result = mysqli_query($con, $sql);
+```
+## 2.4 Class names
+1. Class names should be written in PascalCase.
+1. Use descriptive names that indicate the purpose of the class.
+```
+connect.php
+```
 
