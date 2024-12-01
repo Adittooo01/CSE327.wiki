@@ -1,13 +1,40 @@
 # Homepage (General)
 <img width="1324" alt="Untitled" src="https://github.com/user-attachments/assets/abc5afc2-3802-45aa-86ae-508626c6e878">
+# Login Page
+<img width="1493" alt="Screenshot 2024-12-02 at 2 31 37 AM" src="https://github.com/user-attachments/assets/4afafc22-585d-490d-b905-71079832b9b5">
+# Sign-up Page
+<img width="1493" alt="Screenshot 2024-12-02 at 2 32 17 AM" src="https://github.com/user-attachments/assets/df74a114-b4b1-4c99-8213-a341c9279ec1">
+
 # Homepage (As an admin)
 <img width="1472" alt="ss" src="https://github.com/user-attachments/assets/81f03eb7-817e-4bd8-a837-df951cda87e5">
 # Homepage (As a patient)
 <img width="1472" alt="Screenshot 2024-12-02 at 2 25 40 AM" src="https://github.com/user-attachments/assets/fc1046c3-ed8a-406c-9cc7-f3e06325419e">
 # Doctor's List
 <img width="1472" alt="Screenshot 2024-12-02 at 2 26 30 AM" src="https://github.com/user-attachments/assets/62360a39-e43c-4d48-9f7e-3810aa3c1c0a">
+# Doctor's profile
+<img width="1493" alt="Screenshot 2024-12-02 at 2 34 07 AM" src="https://github.com/user-attachments/assets/72611d24-8dd2-468c-8824-e39df2c946d4">
+
 # Patient's List
-<img width="1472" alt="Screenshot 2024-12-02 at 2 26 30 AM" src="https://github.com/user-attachments/assets/563239f1-5167-47d6-ae51-740445b01876">
-<img width="1472" alt="Screenshot 2024-12-02 at 2 27 30 AM" src="https://github.com/user-attachments/assets/147bea90-58e2-4f33-a632-fb353a596f79">
+<img width="1472" alt="Screenshot 2024-12-02 at 2 27 30 AM" src="https://github.com/user-attachments/assets/4bdc201c-d090-4abb-b493-4599c2da4ee2">
+<img width="1472" alt="Screenshot 2024-12-02 at 2 27 35 AM" src="https://github.com/user-attachments/assets/faaf6300-68c0-4290-b3c1-1de7ee75b2f3">
+
 # Nurse's List
 <img width="1493" alt="Screenshot 2024-12-02 at 2 28 31 AM" src="https://github.com/user-attachments/assets/99648743-d36a-4347-a63b-ef126193bed2">
+# Medicine's List
+<img width="1493" alt="Screenshot 2024-12-02 at 2 30 19 AM" src="https://github.com/user-attachments/assets/0b263ed5-a9df-4c49-9030-5dedd0d0d179">
+icine's List
+# Department's List
+
+<img width="1493" alt="Screenshot 2024-12-02 at 2 32 49 AM" src="https://github.com/user-attachments/assets/496c919a-74fa-4cad-b483-b6feb0f0760a">
+
+# Edit Information
+![Uploading Screenshot 2024-12-02 at 2.35.04 AM.png…]
+<img width="1493" alt="Screenshot 2024-12-02 at 2 35 10 AM" src="https://github.com/user-attachments/assets/755727f9-ad26-44ea-8706-057aba5afd9c">
+()
+<img width="1493" alt="Screenshot 2024-12-02 at 2 35 1
+<img width="1493" alt="Screenshot 2024-12-02 at 2 35 40 AM" src="https://github.com/user-attachments/assets/f76ad530-2d36-46b3-ae86-63bf80afe6ae">
+7 AM" src="https://github.com/user-attachments/assets/8ab
+<img width="1493" alt="Screenshot 2024-12-02 at 2 35 45 AM" src="https://github.com/user-attachments/assets/e2125f62-48e6-4eb8-97c7-ad05346933a2">
+2e9e1-cc1c-449a-81b5-50997fb1b563">
+
+
