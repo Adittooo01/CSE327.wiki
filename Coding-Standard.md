@@ -7,6 +7,7 @@ In software development, coding standards refer to a set of guidelines and best 
 2. Descriptive and meaningful names should be used.
 3. Avoid single-letter variable names.
 ```
- $result = mysqli_query($conn, $sql);
+$doctor_name = mysqli_real_escape_string($conn, $_POST['Doctor_Name']);
+$department_id = mysqli_real_escape_string($conn, $_POST['Department_ID']);
 ```
 
