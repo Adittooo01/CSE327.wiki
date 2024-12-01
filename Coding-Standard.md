@@ -43,9 +43,14 @@ if ($row = $result->fetch_assoc()) {
             echo "</tr></thead>";
         }
 ```
-# Spacing
+# 4. Spacing
 1. Place a space between operators, assignments, and their operands.
 2. Consistent spacing should be used for clarity and readability.
 ```
 if(!isset($_SESSION["loggedin"]) || $_SESSION["loggedin"] !== true)
+```
+# 5. Include
+ 1. No spacing when importing a class
+```
+include("connect.php");
 ```
