@@ -6,10 +6,13 @@
 
 # Homepage (As an admin)
 <img width="1472" alt="ss" src="https://github.com/user-attachments/assets/81f03eb7-817e-4bd8-a837-df951cda87e5">
+
 # Homepage (As a patient)
 <img width="1472" alt="Screenshot 2024-12-02 at 2 25 40 AM" src="https://github.com/user-attachments/assets/fc1046c3-ed8a-406c-9cc7-f3e06325419e">
+
 # Doctor's List
 <img width="1472" alt="Screenshot 2024-12-02 at 2 26 30 AM" src="https://github.com/user-attachments/assets/62360a39-e43c-4d48-9f7e-3810aa3c1c0a">
+
 # Doctor's profile
 <img width="1493" alt="Screenshot 2024-12-02 at 2 34 07 AM" src="https://github.com/user-attachments/assets/72611d24-8dd2-468c-8824-e39df2c946d4">
 
@@ -19,6 +22,7 @@
 
 # Nurse's List
 <img width="1493" alt="Screenshot 2024-12-02 at 2 28 31 AM" src="https://github.com/user-attachments/assets/99648743-d36a-4347-a63b-ef126193bed2">
+
 # Medicine's List
 <img width="1493" alt="Screenshot 2024-12-02 at 2 30 19 AM" src="https://github.com/user-attachments/assets/0b263ed5-a9df-4c49-9030-5dedd0d0d179">
 
@@ -34,6 +38,7 @@
 <img width="1493" alt="Screenshot 2024-12-02 at 2 35 40 AM" src="https://github.com/user-attachments/assets/f76ad530-2d36-46b3-ae86-63bf80afe6ae">
 
 <img width="1493" alt="Screenshot 2024-12-02 at 2 35 45 AM" src="https://github.com/user-attachments/assets/e2125f62-48e6-4eb8-97c7-ad05346933a2">
+
 # Login Page
 <img width="1493" alt="Screenshot 2024-12-02 at 2 31 37 AM" src="https://github.com/user-attachments/assets/4afafc22-585d-490d-b905-71079832b9b5">
 
