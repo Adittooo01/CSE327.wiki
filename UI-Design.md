@@ -30,11 +30,11 @@ icine's List
 # Edit Information
 ![Uploading Screenshot 2024-12-02 at 2.35.04 AM.png…]
 <img width="1493" alt="Screenshot 2024-12-02 at 2 35 10 AM" src="https://github.com/user-attachments/assets/755727f9-ad26-44ea-8706-057aba5afd9c">
-()
+
 <img width="1493" alt="Screenshot 2024-12-02 at 2 35 1
 <img width="1493" alt="Screenshot 2024-12-02 at 2 35 40 AM" src="https://github.com/user-attachments/assets/f76ad530-2d36-46b3-ae86-63bf80afe6ae">
-7 AM" src="https://github.com/user-attachments/assets/8ab
+ src="https://github.com/user-attachments/assets/8ab
 <img width="1493" alt="Screenshot 2024-12-02 at 2 35 45 AM" src="https://github.com/user-attachments/assets/e2125f62-48e6-4eb8-97c7-ad05346933a2">
-2e9e1-cc1c-449a-81b5-50997fb1b563">
+
 
 
