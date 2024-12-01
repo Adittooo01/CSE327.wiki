@@ -33,7 +33,6 @@ connect.php
 1. Class names should be written in PascalCase.
 2. Use descriptive names that indicate the purpose of the class.
 ```
-```
 if ($row = $result->fetch_assoc()) {
             echo "<tr>";
             foreach($row as $col => $val)
@@ -43,5 +42,4 @@ if ($row = $result->fetch_assoc()) {
             }
             echo "</tr></thead>";
         }
-```
 ```
