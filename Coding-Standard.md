@@ -10,4 +10,9 @@ In software development, coding standards refer to a set of guidelines and best 
 $doctor_name = mysqli_real_escape_string($conn, $_POST['Doctor_Name']);
 $department_id = mysqli_real_escape_string($conn, $_POST['Department_ID']);
 ```
+## 2.2 Constants
+* Contants will be written in camelcase.
+```
+$maxbed=300;
+```
 
