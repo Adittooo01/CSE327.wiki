@@ -1,7 +1,6 @@
 # Homepage (General)
 <img width="1324" alt="Untitled" src="https://github.com/user-attachments/assets/abc5afc2-3802-45aa-86ae-508626c6e878">
-# Login Page
-<img width="1493" alt="Screenshot 2024-12-02 at 2 31 37 AM" src="https://github.com/user-attachments/assets/4afafc22-585d-490d-b905-71079832b9b5">
+
 # Sign-up Page
 <img width="1493" alt="Screenshot 2024-12-02 at 2 32 17 AM" src="https://github.com/user-attachments/assets/df74a114-b4b1-4c99-8213-a341c9279ec1">
 
@@ -35,6 +34,8 @@
 <img width="1493" alt="Screenshot 2024-12-02 at 2 35 40 AM" src="https://github.com/user-attachments/assets/f76ad530-2d36-46b3-ae86-63bf80afe6ae">
 
 <img width="1493" alt="Screenshot 2024-12-02 at 2 35 45 AM" src="https://github.com/user-attachments/assets/e2125f62-48e6-4eb8-97c7-ad05346933a2">
+# Login Page
+<img width="1493" alt="Screenshot 2024-12-02 at 2 31 37 AM" src="https://github.com/user-attachments/assets/4afafc22-585d-490d-b905-71079832b9b5">
 
 
 
