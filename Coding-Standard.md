@@ -29,7 +29,7 @@ function printTable($sql, $con){
 ```
 connect.php
 ```
-## 2.4 Class names
+# 3. Indentation
 1. Class names should be written in PascalCase.
 2. Use descriptive names that indicate the purpose of the class.
 ```
@@ -42,4 +42,10 @@ if ($row = $result->fetch_assoc()) {
             }
             echo "</tr></thead>";
         }
+```
+# Spacing
+1. Place a space between operators, assignments, and their operands.
+2. Consistent spacing should be used for clarity and readability.
+```
+if(!isset($_SESSION["loggedin"]) || $_SESSION["loggedin"] !== true)
 ```
