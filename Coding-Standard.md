@@ -50,7 +50,22 @@ if ($row = $result->fetch_assoc()) {
 if(!isset($_SESSION["loggedin"]) || $_SESSION["loggedin"] !== true)
 ```
 # 5. Include
- 1. No spacing when importing a class
+1. No spacing when importing a class
 ```
 include("connect.php");
+```
+# 6. Brackets
+1. Use brackets with single space within all in/else conditions
+```
+if (isset($_POST['delete'])) {
+    $id_to_delete = mysqli_real_escape_string($conn, $_POST['id_to_delete']);
+    $sql = "DELETE FROM installment WHERE Installment_ID = $id_to_delete";
+
+    if (mysqli_query($conn, $sql)) {
+        header('Location: installment.php');
+        exit();
+    } else {
+        echo 'Query error: ' . mysqli_error($conn);
+    }
+}
 ```
