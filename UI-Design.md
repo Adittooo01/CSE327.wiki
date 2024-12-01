@@ -22,13 +22,13 @@
 <img width="1493" alt="Screenshot 2024-12-02 at 2 28 31 AM" src="https://github.com/user-attachments/assets/99648743-d36a-4347-a63b-ef126193bed2">
 # Medicine's List
 <img width="1493" alt="Screenshot 2024-12-02 at 2 30 19 AM" src="https://github.com/user-attachments/assets/0b263ed5-a9df-4c49-9030-5dedd0d0d179">
-icine's List
+
 # Department's List
 
 <img width="1493" alt="Screenshot 2024-12-02 at 2 32 49 AM" src="https://github.com/user-attachments/assets/496c919a-74fa-4cad-b483-b6feb0f0760a">
 
 # Edit Information
-![Uploading Screenshot 2024-12-02 at 2.35.04 AM.png…]
+
 <img width="1493" alt="Screenshot 2024-12-02 at 2 35 10 AM" src="https://github.com/user-attachments/assets/755727f9-ad26-44ea-8706-057aba5afd9c">
 
 <img width="1493" alt="Screenshot 2024-12-02 at 2 35 1
