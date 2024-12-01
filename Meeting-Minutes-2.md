@@ -18,7 +18,7 @@
 # Summary
 
 Action : XAMPP Setup & Database    
- Allocated Team Member(s) : AT, JS  
+Allocated Team Member(s) : AT, JS  
 Deadline : 25/10/2024
 Action : Patient Registration Form (UI) 
 Allocated Team Member(s) : SU, FR  
