@@ -1,6 +1,10 @@
 # Homepage (General)
 <img width="1324" alt="Untitled" src="https://github.com/user-attachments/assets/abc5afc2-3802-45aa-86ae-508626c6e878">
 
+# Login Page
+<img width="1493" alt="Screenshot 2024-12-02 at 2 31 37 AM" src="https://github.com/user-attachments/assets/4afafc22-585d-490d-b905-71079832b9b5">
+
+
 # Sign-up Page
 <img width="1493" alt="Screenshot 2024-12-02 at 2 32 17 AM" src="https://github.com/user-attachments/assets/df74a114-b4b1-4c99-8213-a341c9279ec1">
 
@@ -19,6 +23,10 @@
 # Patient's List
 <img width="1472" alt="Screenshot 2024-12-02 at 2 27 30 AM" src="https://github.com/user-attachments/assets/4bdc201c-d090-4abb-b493-4599c2da4ee2">
 <img width="1472" alt="Screenshot 2024-12-02 at 2 27 35 AM" src="https://github.com/user-attachments/assets/faaf6300-68c0-4290-b3c1-1de7ee75b2f3">
+
+# Patient's Discharge Summary
+<img width="1493" alt="Screenshot 2024-12-02 at 2 45 41 AM" src="https://github.com/user-attachments/assets/10ecbc4b-73d0-49a8-8e56-0758becdbf09">
+
 
 # Nurse's List
 <img width="1493" alt="Screenshot 2024-12-02 at 2 28 31 AM" src="https://github.com/user-attachments/assets/99648743-d36a-4347-a63b-ef126193bed2">
@@ -39,8 +47,12 @@
 
 <img width="1493" alt="Screenshot 2024-12-02 at 2 35 45 AM" src="https://github.com/user-attachments/assets/e2125f62-48e6-4eb8-97c7-ad05346933a2">
 
-# Login Page
-<img width="1493" alt="Screenshot 2024-12-02 at 2 31 37 AM" src="https://github.com/user-attachments/assets/4afafc22-585d-490d-b905-71079832b9b5">
+# Register New Information
+<img width="1493" alt="Screenshot 2024-12-02 at 2 44 56 AM" src="https://github.com/user-attachments/assets/9de5057b-4008-4ea4-b3d4-0c646f276c09">
+
+<img width="1493" alt="Screenshot 2024-12-02 at 2 44 32 AM" src="https://github.com/user-attachments/assets/eb95a35f-7f44-48e3-93df-15e60b554fd8">
+<img width="1493" alt="Screenshot 2024-12-02 at 2 44 38 AM" src="https://github.com/user-attachments/assets/d168f915-0f4f-46dd-8152-859f402e22f7">
+<img width="1493" alt="Screenshot 2024-12-02 at 2 44 46 AM" src="https://github.com/user-attachments/assets/ad8e1de3-90cf-4397-9582-846d007f2dd2">
 
 
 
