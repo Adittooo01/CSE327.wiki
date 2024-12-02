@@ -53,7 +53,7 @@ if(!isset($_SESSION["loggedin"]) || $_SESSION["loggedin"] !== true)
 ```
 include("connect.php");
 ```
-# 6. Brackets
+# 6. Conditions
 1. Use brackets with single space within all in/else conditions
 ```
 if (isset($_POST['delete'])) {
