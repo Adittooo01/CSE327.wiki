@@ -30,8 +30,7 @@ function printTable($sql, $con){
 connect.php
 ```
 # 3. Indentation
-1. Class names should be written in PascalCase.
-2. Use descriptive names that indicate the purpose of the class.
+1. Single space for indentation.
 ```
 if ($row = $result->fetch_assoc()) {
             echo "<tr>";
