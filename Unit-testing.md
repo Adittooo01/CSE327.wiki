@@ -30,7 +30,8 @@ if ($_SESSION["user_type"] === "Admin") {
 
 ?>```
 
-<img width="441" alt="Screenshot 2024-12-03 at 2 42 25 AM" src="https://github.com/user-attachments/assets/b0254c62-6b95-4123-a223-831ecb4bbdf2">
 
+
+<img width="441" alt="Screenshot 2024-12-03 at 2 42 25 AM" src="https://github.com/user-attachments/assets/9c7a4fc4-c8d1-4331-99ad-19da0bcf5a00">
 
 
